@@ -13,6 +13,7 @@ Simple QA RAG service built with FastAPI, PostgreSQL + pgvector, and pluggable l
 ## Prerequisites
 
 - Python 3.10+
+- Intel Macs: use Python 3.10-3.12 for compatible PyTorch wheels
 - `uv`
 - PostgreSQL 14+ with `pgvector` extension available
 - For local mode: Ollama running locally (default: `http://localhost:11434`)
